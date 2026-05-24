@@ -1,0 +1,8 @@
+type,id,title,owner,assigned,priority,start,deadline,descMode,description,completed,notified,timestamp,message
+task,1715764800001,"Test Task Scenario 1",Bob,Grace,Medium,2026-05-10T10:00,2026-05-20T10:00,text,"Test description 1",false,false,,
+task,1715764800002,"Test Task Scenario 2",Charlie,Heidi,High,2026-05-12T10:00,2026-05-15T10:00,list,"[""Research"";;""Draft"";;""Review""]",false,false,,
+task,1715764800003,"Test Task Scenario 3",Diana,Ivan,Low,2026-05-15T12:00,2026-05-18T12:00,text,"Test description 3",false,false,,
+task,1715764800004,"Test Task Scenario 4",Eve,Judy,Medium,2026-05-14T09:00,2026-05-22T09:00,list,"[""Build"";;""Test"";;""Deploy""]",false,false,,
+task,1715764800005,"Test Task Scenario 5",Alice,Frank,High,2026-05-08T15:00,2026-05-14T15:00,text,"Test description 5",true,false,,
+log,,,,,,,,,,,,2026-05-15 15:30:00,System initialized with CSV database migration.
+log,,,,,,,,,,,,2026-05-15 15:31:00,User Admin converted initial dummy data to CSV.
